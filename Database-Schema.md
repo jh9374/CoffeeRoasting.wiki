@@ -1,5 +1,7 @@
 # Database Schema
 
+![Coffee Roasting](https://user-images.githubusercontent.com/39279427/109711969-0faf6b80-7b65-11eb-9e24-50988bcc20cf.png)
+
 ## [](#users)`users`
 
 | column name      | data type  | details                   |
