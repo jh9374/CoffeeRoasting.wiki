@@ -59,12 +59,16 @@ As a user, I want to be able to have a personal page so I can access my personal
   * User will be able to see their reviews and update or remove them
 * Will user be able to see their orders if any?
   * User will be able to see their orders in the orders section and cancel them before shipping status
+* Will the user be able to see their likes for products or reviews?
+  * User will be able to see their likes for both products and reviews
+  * User will have a "liked Coffee" section and a "Liked Reviews" section
 * Will user be able to create their own Roastery?
   * User will be able to set themselves as Roasters through a provided form to fill out their Roaster data
 ### Acceptance Criteria
-* User will be able to edit their personal information on their profile page
-* Profile page should have a review sectionw with all ther user's reviews
-* Profile page should have an orders section with all the user's orders and statuses
+* When on the profile page, user will be able to edit their personal information
+* When on the Profile page, user should have a review section with all their user's reviews
+* When on the Profile page, user should have an orders section with all the user's orders and statuses
+* When on the Profile page, user should have a "Liked Coffee" and "Liked Reviews" section that displays the user's likes in both categories
 * Profile page should have an option to let user toggle a form to set their roaster info
 ## Roastery Profile
 As a user, I want to have a roastery profile so that I can showcase my Roastery, list my products, and manage orders
@@ -123,7 +127,7 @@ As a user, I want each product to have their own page so I can read it's content
 * When I navigate to the individual product page "/products/productId", I will see the individual product's page with only information pertaining to that product along with reviews, a purchase option, and ability to got to Roaster's page
 * When on this page, I will be able to add the product to my cart for purchase, I will also be able to add/edit/remove  review
 ## Purchase
-* As a user, I want to be able to purchase coffee so I can try and review it
+As a user, I want to be able to purchase coffee so I can try and review it
 ### Questions
 * Where can the user add an item to cart?
   * Once user has submitted the add request on the product's page, then the product will be added to cart
@@ -138,3 +142,15 @@ As a user, I want each product to have their own page so I can read it's content
 * When I logged in, I can see a cart icon on my nav bar regardless if I have any items and I can click and go to the cart's page
 * When I am on the cart's page, I can review my items and then click somewhere to continue purchase which will submit my order
 * When I am on my profile page, I can see my order's status under the order's section
+## Likes
+As a user, I want to be able to like reviews and coffee's so that I can show my appreciation and see them on my profile
+### Questions
+* What can the user like?
+  * The user can like reviews and coffee products
+* Where can the user see their likes?
+  * The user can see their likes on their profile or on the product's page
+* Can the user remove a like?
+  * The user can like or dislike on either review or coffee products
+### Acceptance Criteria
+* When I see a review or product I like, I will press the like button and it will change the color indicating that I liked the review
+* When I want to unlike a product or review, I will press the like button and it will revert to it's original color indicating a successful unlike
