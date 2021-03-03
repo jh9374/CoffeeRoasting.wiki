@@ -3,19 +3,39 @@
 ## Login
 As a user, I want to be able to login via form so I can access my profile, purchase, and write reviews
 ### Questions
-* What can an authenticated user do after login?
+* How can user login?
+  * User can login via form that will request username and password
+* What happens if user enter's wrong username or password?
+  * User will get an error on the form indicating that the credentials did not match
+* What if user does not have an account when on this form?
+  * There will be a link below the form, asking user to open signup form if they do not have an account
+* Will we use session-based or token-based authentication?
+  * We will have both session based and csrf token authentication
+* What happens after user logs in?
   * User will be redirected from landing page to products page and see all products, ratings and reviews
 ### Acceptance Criteria
+* When user want's to login, user will click on login button to show login form
+* When user enters the wrong credentials, user will see errors display on form
+* When user clicks on signup link in login form, the login form will close and the signup link will open
+* When user is logged in and refreshes page, user will remain logged in
+* When user logs out, navigation to their profile will redirect to landing page at "/" route
 * After login, user should be on products page and be able to create a review
-
 ## Sign Up
 As a user, I want to be able to sign up via a form to gain privileges to use site
 ### Questions
+* What happens if username or email already exists?
+  * User will get error message on form indicating that this user already exists and asking them to go to login form to login
+* What happens if passwords don't match up, or password strength is low?
+  * User will get error message on form indicating that passwords are not the same
+  * User will get an error message on form indicating that the password strength is low with a reminder of which characters to use
 * What will happen after a user signs up?
   * User will be redirected to the profile page and encouraged to complete profile
 * What if user does not complete profile
   * User will be able to maneauver through site as an authenticated user
 ### Acceptance Criteria
+* During signup, if user already has an account with that username or email, they will be prompted to login
+* During signup, if user enters the confirmed password incorrectly, they will get an error message
+* During signup, if user's password strength is low, there will be an error displayed
 * After sign up, user should see their blank profile page and will be asked via an alert of some kind to kindly complete profile
 * If profile is not complete, user should be able to do all functions of a logged in user, but not be marked as a roaster
 ## Logout
