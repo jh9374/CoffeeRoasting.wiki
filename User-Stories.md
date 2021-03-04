@@ -10,7 +10,7 @@ As a user, I want to be able to login via form so I can access my profile, purch
 * What if user does not have an account when on this form?
   * There will be a link below the form, asking user to open signup form if they do not have an account
 * Will we use session-based or token-based authentication?
-  * We will have both session based and csrf token authentication
+  * We will have session-based authentication.
 * What happens after user logs in?
   * User will be redirected from landing page to products page and see all products, ratings and reviews
 ### Acceptance Criteria
@@ -39,6 +39,12 @@ As a user, I want to be able to sign up via a form to gain privileges to use sit
 * After sign up, user should see their blank profile page and will be asked via an alert of some kind to kindly complete profile
 * If profile is not complete, user should be able to do all functions of a logged in user, but not be marked as a roaster
 ## Logout
+As a user, I want to log out so that I can close my session
+### Questions
+* What happens when user logs out?
+  * User will be redirected to landing page on "/" route
+* What happens to the auth token and session token? 
+  * Session token will be set to null and auth token 
 ## Not Authenticated User
 As a user, who has not signed up or logged in, I want to see the products, ratings, reviews and roaster profiles
 ### Questions
