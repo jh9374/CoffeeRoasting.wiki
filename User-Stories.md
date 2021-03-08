@@ -25,17 +25,15 @@ As a user, I want to be able to sign up via a form to gain privileges to use sit
 ### Questions
 * What happens if username or email already exists?
   * User will get error message on form indicating that this user already exists and asking them to go to login form to login
-* What happens if passwords don't match up, or password strength is low?
+* What happens if passwords don't match up?
   * User will get error message on form indicating that passwords are not the same
-  * User will get an error message on form indicating that the password strength is low with a reminder of which characters to use
 * What will happen after a user signs up?
   * User will be redirected to the profile page and encouraged to complete profile
 * What if user does not complete profile
-  * User will be able to maneauver through site as an authenticated user
+  * User will be able to maneuver through site as an authenticated user
 ### Acceptance Criteria
 * During signup, if user already has an account with that username or email, they will be prompted to login
 * During signup, if user enters the confirmed password incorrectly, they will get an error message
-* During signup, if user's password strength is low, there will be an error displayed
 * After sign up, user should see their blank profile page and will be asked via an alert of some kind to kindly complete profile
 * If profile is not complete, user should be able to do all functions of a logged in user, but not be marked as a roaster
 ## Logout
@@ -43,12 +41,12 @@ As a user, I want to log out so that I can close my session
 ### Questions
 * What happens when user logs out?
   * User will be redirected to landing page on "/" route
-* What happens to the auth token and session token? 
-  * Session token will be set to null and auth token 
+* What happens to the session token? 
+  * Session token will be removed
 ## Not Authenticated User
 As a user, who has not signed up or logged in, I want to see the products, ratings, reviews and roaster profiles
 ### Questions
-* What can an unathenticated user access?
+* What can an unauthenticated user access?
   * User can not make modifications and can only view products page, individual product, and Roastery page
 * What if an unauthenticated user attempts to create a review or purhcase
   * User should not be able to see those options but if attempted, will be see an alert to login/signup
